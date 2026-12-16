@@ -7,7 +7,7 @@ One section is added every day.
 ## Roadmap
 
 - [x] 01 — Message passing basics
-- [ ] 02 — GCN
+- [x] 02 — GCN
 - [ ] 03 — GraphSAGE
 - [ ] 04 — GAT
 - [ ] 05 — GIN
