@@ -9,7 +9,7 @@ One section is added every day.
 - [x] 01 — Message passing basics
 - [x] 02 — GCN
 - [x] 03 — GraphSAGE
-- [ ] 04 — GAT
+- [x] 04 — GAT
 - [ ] 05 — GIN
 - [ ] 06 — GATv2
 - [ ] 07 — SGC
