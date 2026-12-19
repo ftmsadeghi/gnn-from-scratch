@@ -10,7 +10,7 @@ One section is added every day.
 - [x] 02 — GCN
 - [x] 03 — GraphSAGE
 - [x] 04 — GAT
-- [ ] 05 — GIN
+- [x] 05 — GIN
 - [ ] 06 — GATv2
 - [ ] 07 — SGC
 - [ ] 08 — APPNP
