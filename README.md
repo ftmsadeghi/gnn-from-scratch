@@ -12,7 +12,7 @@ One section is added every day.
 - [x] 04 — GAT
 - [x] 05 — GIN
 - [x] 06 — GATv2
-- [ ] 07 — SGC
+- [x] 07 — SGC
 - [ ] 08 — APPNP
 - [ ] 09 — ChebNet
 - [ ] 10 — Over-smoothing
