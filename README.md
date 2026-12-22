@@ -13,7 +13,7 @@ One section is added every day.
 - [x] 05 — GIN
 - [x] 06 — GATv2
 - [x] 07 — SGC
-- [ ] 08 — APPNP
+- [x] 08 — APPNP
 - [ ] 09 — ChebNet
 - [ ] 10 — Over-smoothing
 - [ ] 11 — Graph pooling (TopK, DiffPool)
