@@ -14,7 +14,7 @@ One section is added every day.
 - [x] 06 — GATv2
 - [x] 07 — SGC
 - [x] 08 — APPNP
-- [ ] 09 — ChebNet
+- [x] 09 — ChebNet
 - [ ] 10 — Over-smoothing
 - [ ] 11 — Graph pooling (TopK, DiffPool)
 - [ ] 12 — Positional encodings (Laplacian PE, RWSE)
