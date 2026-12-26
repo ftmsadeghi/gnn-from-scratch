@@ -17,7 +17,7 @@ One section is added every day.
 - [x] 09 — ChebNet
 - [x] 10 — Over-smoothing
 - [x] 11 — Graph pooling (TopK, DiffPool)
-- [ ] 12 — Positional encodings (Laplacian PE, RWSE)
+- [x] 12 — Positional encodings (Laplacian PE, RWSE)
 - [ ] 13 — Graph Transformer
 - [ ] 14 — Applications: node classification, link prediction, graph classification
 
